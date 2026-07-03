@@ -255,3 +255,11 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 - Gave today's contest in Codechef. Solved 4 questions [Profile Link](https://www.codechef.com/users/arthp_09)
 - Built a small project in python 
     - Expense Tracker CLI [REPO LINK](https://github.com/atharvapandey09/Expense-Tracker)
+
+## 2/07/2026 [DAY-15](./2_DAY-15/)
+
+- Studied Sliding window 
+    - [First Negative in Windows of Size K](https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1)
+    - [Max Sum Subarray of size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
+
+- Studied Internet basics - IP,DNS,Ports,URL,HTTP,API Basics, REST , REST API 
