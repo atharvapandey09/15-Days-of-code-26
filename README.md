@@ -263,3 +263,22 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
     - [Max Sum Subarray of size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1)
 
 - Studied Internet basics - IP,DNS,Ports,URL,HTTP,API Basics, REST , REST API 
+
+# THIRD PHASE OF 15 DAYS OF CODE
+
+## 2/12/2026 DAY-1
+
+- Started with NodeJS basics.
+- Studied Nginx server in NodeJS.
+- Studied about NoSQL DB like MongoDB.
+- Set up MongoDB atlas
+
+## 3/12/2026 DAY-2
+
+- Studied about nodemon for auto restarting the server
+- Studied about Environment Variables and .env
+- Started with express 
+- Studied CORS and middlewares
+- Started with mongoose (ODM) for MongoDB. studied about schema, model, hooks, methods in mongoose
+- Studied how to hash password.
+- Studied about JWT - access and refresh token theory and code in NodeJS
