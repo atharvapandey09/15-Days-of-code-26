@@ -283,17 +283,32 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 - Studied how to hash password.
 - Studied about JWT - access and refresh token theory and code in NodeJS
 
-## 4/12/25 DAY-3
+## 4/12/26 DAY-3
 
 - Studied how to generate email template and send emails using mailman and nodemailer
 - Studied register user flow 
 - Studied how to write auth middleware and its use
 - Studied about path ans query params in express
 
-## 5/12/25 DAY-4
+## 5/12/26 DAY-4
 
 - Attended leetcode biweekly contest - solved 2Q
 - Studied Zod basics for validating incoming input.
 - implemented logout, forgot-password, change-password, email-verification, resend-email-verification, reset-password feature in my backend project
+
+## 6/12/26 DAY-5 
+
+- implemented routes in my backend project
+- was sick today
+
+## 7/12/26 DAY-6
+
+- attended codechef monday munch contest
+- went to a wedding
+
+## 8/12/26 DAY-7
+
+- implemented new DB model, new controller, new schemas for my backend project
+- studied aggregation pipeline in MongoDB
 
 
