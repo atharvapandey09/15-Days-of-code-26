@@ -312,3 +312,13 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 - studied aggregation pipeline in MongoDB
 
 
+## 10/12/26 DAY-8
+
+- upsolved questions from past contest
+- finished with aggregation pipeline
+- worked on my backend project
+
+## 11/12/26 DAY-9
+
+- attended codeforces div 3 contest
+- implemented project controller and routes in my backend project
