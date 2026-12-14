@@ -322,3 +322,13 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 
 - attended codeforces div 3 contest
 - implemented project controller and routes in my backend project
+
+## 12/12/26 DAY-10
+
+- studied about multer for file upload (bit confusing)
+- studied about cloudinary file uploading service.
+
+## 13/12/26 DAY - 11
+
+- attended leetcode weekly contest
+- upsolved problems from the contest
